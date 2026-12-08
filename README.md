@@ -3,19 +3,20 @@
 HAL東京・高度情報学科での学習を通じて制作したプロジェクトを、学年別にまとめています。
 Web開発から、Pythonを用いたハードウェア制御まで取り組んでいます。
 
-## 2年次制作（2026年度）
+## 2026年度 — 2年次制作
 
 ### [Raspberry Pi 温湿度モニター](https://github.com/hachimitsuGL/rpi-temperature-humidity-monitor)
 
-**使用技術：** Python / Flask / Raspberry Pi / GPIO / HTML / CSS / JavaScript
-
-**開発方式：** AI協働開発（L2）
+*Python · Flask · Raspberry Pi · GPIO · HTML · CSS · JavaScript* ｜ **L2**
 
 DHT11センサーで取得した温湿度を、OLED・5色LED・Webダッシュボードに表示するモニタリングシステムです。
-物理ボタンで快適範囲を調整でき、ブラウザでは温湿度の推移をグラフで確認できます。ロジックの単体テストとGitHub Actionsによる自動テストも用意しています。
 
 <details>
-<summary>担当範囲・AI活用の詳細</summary>
+<summary>制作詳細・AI活用範囲</summary>
+
+物理ボタンで快適範囲を調整でき、ブラウザでは温湿度の推移をグラフで確認できます。ロジックの単体テストとGitHub Actionsによる自動テストも用意しています。
+
+**開発方式：** AI協働開発（L2）
 
 **担当範囲：** 企画・システム設計・ハードウェア選定・回路設計・配線・GPIO制御・ソフトウェア実装・実機検証
 
@@ -23,19 +24,20 @@ DHT11センサーで取得した温湿度を、OLED・5色LED・Webダッシュ�
 
 </details>
 
-## 1年次制作（2025年度）
+## 2025年度 — 1年次制作
 
 ### [プライス道場（Price Dojo）](https://github.com/hachimitsuGL/price_dojo)
 
-**使用技術：** HTML / CSS / JavaScript / Google Apps Script / Google スプレッドシート
-
-**開発方式：** AI協働開発（L2）
+*HTML · CSS · JavaScript · Google Apps Script · Google スプレッドシート* ｜ **L2**
 
 商品画像や商品名から価格を予想するブラウザゲームです。
-制限時間付きの価格予想、スコア計算、ユーザー登録・ログイン、成績保存、ランキング表示などを実装しました。楽天・Yahoo!のAPIから商品情報を取得する仕組みも用意しています。
 
 <details>
-<summary>担当範囲・AI活用の詳細</summary>
+<summary>制作詳細・AI活用範囲</summary>
+
+制限時間付きの価格予想、スコア計算、ユーザー登録・ログイン、成績保存、ランキング表示などを実装しました。楽天・Yahoo!のAPIから商品情報を取得する仕組みも用意しています。
+
+**開発方式：** AI協働開発（L2）
 
 **担当範囲：** 企画・ゲームルール設計・UI設計・HTML/CSS実装・データ構造設計・動作検証
 
@@ -45,15 +47,16 @@ DHT11センサーで取得した温湿度を、OLED・5色LED・Webダッシュ�
 
 ### [魂の匠 宮崎英高](https://github.com/hachimitsuGL/Artist_MiyazakiHidetaka)
 
-**使用技術：** HTML / CSS / JavaScript / Leaflet
-
-**開発方式：** AI支援開発（L1）
+*HTML · CSS · JavaScript · Leaflet* ｜ **L1**
 
 ゲームクリエイター・宮崎英高の作品や表現技法を紹介するWebサイトです。
-作品紹介や芸術分析に加え、『ELDEN RING』の地図を利用したインタラクティブな閲覧ページを制作しました。
 
 <details>
-<summary>担当範囲・AI活用の詳細</summary>
+<summary>制作詳細・AI活用範囲</summary>
+
+作品紹介や芸術分析に加え、『ELDEN RING』の地図を利用したインタラクティブな閲覧ページを制作しました。
+
+**開発方式：** AI支援開発（L1）
 
 **担当範囲：** 企画・UI設計・ビジュアルデザイン・素材選定・フロントエンド実装
 
@@ -63,15 +66,16 @@ DHT11センサーで取得した温湿度を、OLED・5色LED・Webダッシュ�
 
 ### [Long Distance Cycling Guide](https://github.com/hachimitsuGL/long-distance-cycling-guide)
 
-**使用技術：** HTML / CSS / JavaScript
-
-**開発方式：** AI協働開発（L2）
+*HTML · CSS · JavaScript* ｜ **L2**
 
 長距離サイクリングの楽しさやルート、自転車の選び方を紹介するWebサイトです。
-東アジアのサイクリングルートの比較・並び替え、自転車の仕様比較、画像スライダーなどを実装しました。
 
 <details>
-<summary>担当範囲・AI活用の詳細</summary>
+<summary>制作詳細・AI活用範囲</summary>
+
+東アジアのサイクリングルートの比較・並び替え、自転車の仕様比較、画像スライダーなどを実装しました。
+
+**開発方式：** AI協働開発（L2）
 
 **担当範囲：** 企画・機能設計・ワイヤーフレーム作成・UI設計・フロントエンド実装
 
@@ -81,14 +85,16 @@ DHT11センサーで取得した温湿度を、OLED・5色LED・Webダッシュ�
 
 ---
 
-## 生成AIの活用方針
+<details>
+<summary>生成AIの活用方針・開発方式の定義</summary>
+
+### 生成AIの活用方針
 
 生成AIを、学習・開発効率の向上・品質改善のためのツールとして積極的に活用しています。
 各プロジェクトでは、開発方式・自身の担当範囲・AI活用範囲を明記し、制作過程の透明性を重視しています。
 AIによって生成されたコードについても、技術的な理解・動作確認・品質管理を重視しています。
 
-<details>
-<summary>開発方式の分類（L0〜L3）</summary>
+### 開発方式の分類（L0〜L3）
 
 | 区分 | 開発方式 | 定義 |
 | --- | --- | --- |
